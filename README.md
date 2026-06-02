@@ -1,4 +1,4 @@
 # shachipc-demo
-This is my first Git - repository.
-Author- Shachi Sharma
+<I>This is my first Git - repository.</I>
+<p>Author- Shachi Sharma</p>
 
